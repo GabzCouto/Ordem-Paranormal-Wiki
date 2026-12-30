@@ -1,0 +1,135 @@
+.Container{
+    display: grid;
+  grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: 15vh 4.5vh 1fr 10vh  ;
+    grid-template-areas: 
+    "header header header header header"
+    "nav nav nav nav nav"
+    "aside main main main main"
+    "footer footer footer footer footer";
+}
+
+header{
+  grid-area: header;
+  background-color: rgb(21, 24, 30);
+  text-align: center;
+  font-size: small;
+  color: #edf1e5;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    h1 {
+  font-size: 140px;
+  text-shadow: 8px 8px 16px rgb(109, 141, 142);
+}
+}
+
+nav{
+  grid-area: nav;
+  background-color: rgb(21, 51, 60);
+}
+
+footer{
+    grid-area: footer;
+  background-color: rgb(21, 51, 60);
+}
+
+aside{
+    grid-area: aside;
+    background-color: #0b1c22;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    flex-wrap: wrap;         
+    gap: 20px;  
+    h1{
+        font-size: 70px;
+        color: #edf1e5;
+        text-align: center;
+        text-shadow: 8px 8px 16px rgb(109, 141, 142);
+    }
+}
+
+main{
+    grid-area: main;
+    background-color: rgb(21, 24, 30);
+
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr ;
+    grid-template-rows: 50vh 60vh 50vh 20vh 50vh ;
+    grid-template-areas: 
+    "sob sob sob sob"
+    "prin prin prin prin"
+    "nov nov nov img"
+    "ep ep ep ep"
+    "side carroseul carroseul side2";
+}
+
+#sob{
+    grid-area: sob;
+    background-color: rgb(21, 24, 30);
+    color: #f5f5e9;
+    font-size: x-large;
+    h1{
+        font-size: 50px;
+        color: #edf1e5;
+        text-align: center;
+        text-shadow: 8px 8px 16px rgb(109, 141, 142);
+    }
+}
+
+#prin{
+    grid-area: prin;
+    background-color: rgb(21, 24, 30);
+    font-size: smaller;
+    
+}
+
+#nov{
+    grid-area: nov;
+    background-color: rgb(21, 24, 30);
+    font-size: larger;
+    color: #f5f5e9;
+    h1{
+        font-size: 50px;
+        color: #edf1e5;
+        text-align: center;
+        text-shadow: 8px 8px 16px rgb(109, 141, 142);
+    }
+}
+
+#img{
+    grid-area: img;
+    background-color: rgb(21, 24, 30);
+}
+
+#ep{
+    grid-area: ep;
+    background-color: rgb(21, 24, 30);
+    font-size: larger;
+    color: #f5f5e9;
+    h1{
+        font-size: 70px;
+        color: #edf1e5;
+        text-align: center;
+        text-shadow: 8px 8px 16px rgb(109, 141, 142);
+    }
+}
+
+#side{
+    grid-area: side;
+    background-color: rgb(21, 24, 30);
+}
+
+#carroseul{
+    grid-area: carroseul;
+    background-color: rgb(21, 24, 30);
+    h3{
+    color: #edf1e5;
+    text-shadow: 8px 8px 16px rgb(109, 141, 142);
+}
+}
+
+#side2{
+    grid-area: side2;
+    background-color: rgb(21, 24, 30);
+}
+

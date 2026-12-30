@@ -1,0 +1,135 @@
+.Container{
+    display: grid;
+  grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: 15vh 4.5vh 1fr 10vh  ;
+    grid-template-areas: 
+    "header header header header header"
+    "nav nav nav nav nav"
+    "aside main main main main"
+    "footer footer footer footer footer";
+}
+
+header{
+  grid-area: header;
+  background-color: #1a0f10;
+  text-align: center;
+  font-size: small;
+  color: #edf1e5;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    h1 {
+  font-size: 140px;
+  text-shadow: 8px 8px 16px red;
+}
+}
+
+nav{
+  grid-area: nav;
+  background-color: #141414;
+}
+
+footer{
+    grid-area: footer;
+    background-color: #141414;
+}
+
+aside{
+    grid-area: aside;
+    background-color: #241d1d;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    flex-wrap: wrap;         
+    gap: 20px;  
+    h1{
+        font-size: 70px;
+        color: #edf1e5;
+        text-align: center;
+        text-shadow: 8px 8px 16px red;
+    }
+}
+
+main{
+    grid-area: main;
+    background-color: #1a0f10;
+
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr ;
+    grid-template-rows: 40vh 70vh 50vh 20vh 50vh ;
+    grid-template-areas: 
+    "sob sob sob sob"
+    "prin prin prin prin"
+    "nov nov nov img"
+    "ep ep ep ep"
+    "side carroseul carroseul side2";
+}
+
+#sob{
+    grid-area: sob;
+    background-color: #1a0f10;
+    color: #f5f5e9;
+    font-size: x-large;
+    h1{
+        font-size: 50px;
+        color: #edf1e5;
+        text-align: center;
+        text-shadow: 8px 8px 16px red;
+    }
+}
+
+#prin{
+    grid-area: prin;
+    background-color: #1a0f10;
+    font-size: smaller;
+    
+}
+
+#nov{
+    grid-area: nov;
+    background-color: #1a0f10;
+    font-size: larger;
+    color: #f5f5e9;
+    h1{
+        font-size: 50px;
+        color: #edf1e5;
+        text-align: center;
+        text-shadow: 8px 8px 16px red;
+    }
+}
+
+#img{
+    grid-area: img;
+    background-color: #1a0f10;
+}
+
+#ep{
+    grid-area: ep;
+    background-color: #1a0f10;
+    font-size: larger;
+    color: #f5f5e9;
+    h1{
+        font-size: 70px;
+        color: #edf1e5;
+        text-align: center;
+        text-shadow: 8px 8px 16px red;
+    }
+}
+
+#side{
+    grid-area: side;
+    background-color: #1a0f10;
+}
+
+#carroseul{
+    grid-area: carroseul;
+    background-color: #1a0f10;
+    h3{
+    color: #edf1e5;
+    text-shadow: 8px 8px 16px red;
+}
+}
+
+#side2{
+    grid-area: side2;
+    background-color: #1a0f10;
+}
+
